@@ -1,0 +1,125 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[╭─](fg:surface2)\
+[](fg:surface1)\
+$os\
+[](bg:peach fg:surface1)\
+$directory\
+$git_branch\
+$git_status\
+$c$rust$golang$nodejs$php$java$kotlin$haskell$python\
+[](fg:peach bg:sapphire)\
+$conda\
+[](fg:sapphire bg:lavender)\
+$username\
+[](fg:lavender)\
+$line_break\
+[╰─](fg:surface2)\
+$character"""
+
+palette = 'catppuccin_mocha'
+
+[os]
+disabled = false
+style = "bg:surface1 fg:text"
+
+[os.symbols]
+Arch = "   "
+Linux = " 󰌽  "
+
+[directory]
+style = "bg:peach fg:crust"
+format = "[ $path ]($style)"
+truncation_length = 0
+
+[directory.substitutions]
+"~" = " "
+
+[git_branch]
+symbol = " "
+style = "bg:peach fg:crust"
+format = '[ $symbol$branch ]($style)'
+
+[git_status]
+style = "bg:peach fg:crust"
+format = '[($all_status$ahead_behind )]($style)'
+
+[nodejs]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[c]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[rust]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[golang]
+symbol = "󰟓 "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[php]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[java]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[kotlin]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[haskell]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol](fg:crust bg:peach)]($style)'
+
+[python]
+symbol = " "
+style = "bg:peach"
+format = '[[ $symbol( $version)(\(#$virtualenv\)) ](fg:crust bg:peach)]($style)'
+
+[conda]
+symbol = " "
+style = "bg:sapphire"
+format = '[[ $symbol( $environment) ](fg:crust bg:sapphire)]($style)'
+
+[username]
+show_always = true
+style_user = "bg:lavender fg:crust"
+style_root = "bg:lavender fg:crust"
+format = '[[  $user ](fg:crust bg:lavender)]($style)'
+
+[time]
+disabled = true
+
+[line_break]
+disabled = false
+
+[character]
+success_symbol = '[❯](bold fg:green)'
+error_symbol = '[❯](bold fg:red)'
+
+[palettes.catppuccin_mocha]
+red = "#ff5f5f"
+peach = "#ed8796"
+yellow = "#eed49f"
+green = "#a6da95"
+sapphire = "#7dc4e4"
+lavender = "#7dc4e4"
+crust = "#11111b"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+text = "#1793d1"

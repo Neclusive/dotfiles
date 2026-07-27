@@ -1,0 +1,22 @@
+{
+  "custom/distro": {
+    "format": "",
+    "on-click": "rofi -show window",
+    "tooltip": false
+  },
+  "custom/terminal": {
+    "format": "󰆍",
+    "on-click": "kitty",
+    "tooltip": false
+  },
+  "custom/files": {
+    "format": "",
+    "on-click": "nautilus",
+    "tooltip": false
+  },
+  "custom/browser": {
+    "format": "",
+    "on-click": "firefox",
+    "tooltip": false
+  }
+}

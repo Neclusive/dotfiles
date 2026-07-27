@@ -1,0 +1,7 @@
+{
+  "clock": {
+    "timezone": "Asia/Jakarta",
+    "format": "<span size='12pt'>{:%H:%M  }</span>",
+    "format-alt": "<span size='11pt'>{:%d %B %Y  }</span>",
+  }
+}

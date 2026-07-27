@@ -1,0 +1,109 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "source": "~/.config/fastfetch/arch.txt",
+    "padding": {
+      "top": 0,
+      "right": 5
+    },
+    "color": {
+      "1": "34"
+    }
+  },
+  "display": {
+    "separator": " : ",
+    "key": {
+      "width": 0
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "title",
+      "key": "",
+      "format": "{1} @ {2}"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭───────────────────────────────────────────╮"
+    },
+    {
+      "type": "os",
+      "key": "  󰣇  OS      ",
+      "keyWidth": 16,
+      "keyColor": "34"
+    },
+    {
+      "type": "kernel",
+      "key": "    Kernel  ",
+      "keyWidth": 16,
+      "keyColor": "36"
+    },
+    {
+      "type": "shell",
+      "key": "  󰞷  Shell   ",
+      "keyWidth": 16,
+      "keyColor": "32"
+    },
+    {
+      "type": "packages",
+      "key": "  󰏖  Packages",
+      "keyWidth": 16,
+      "keyColor": "33"
+    },
+    {
+      "type": "uptime",
+      "key": "    Uptime  ",
+      "keyWidth": 16,
+      "keyColor": "31"
+    },
+    {
+      "type": "wm",
+      "key": "  󱂬  Env     ",
+      "keyWidth": 16,
+      "keyColor": "35"
+    },
+    {
+      "type": "custom",
+      "format": "╰───────────────────────────────────────────╯"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "╭───────────────────────────────────────────────────╮"
+    },
+    {
+      "type": "cpu",
+      "key": "  CPU      ",
+      "keyWidth": 16,
+      "keyColor": "34"
+    },
+    {
+      "type": "gpu",
+      "key": "  GPU      ",
+      "keyWidth": 16,
+      "keyColor": "32"
+    },
+    {
+      "type": "memory",
+      "key": "  RAM      ",
+      "keyWidth": 16,
+      "keyColor": "33"
+    },
+    {
+      "type": "disk",
+      "key": "  Storage  ",
+      "keyWidth": 16,
+      "keyColor": "31"
+    },
+    {
+      "type": "custom",
+      "format": "╰───────────────────────────────────────────────────╯"
+    },
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}
