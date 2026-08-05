@@ -20,21 +20,7 @@
 ------------------
 ---- MONITORS ----
 ------------------
--- Secondary 1080p Monitor on the left, aligned to the bottom
-hl.monitor({
-    output = "HDMI-A-1",
-    mode = "1920x1080@60", -- Change to your actual refresh rate
-    position = "0x360",    -- Starts at X=0, pushed down 360px to line up the bottom
-    scale = 1,
-})
-
--- Main 1440p Monitor on the right
-hl.monitor({
-    output = "DP-2",
-    mode = "2560x1440@60", -- Change to your actual refresh rate
-    position = "1920x0",   -- Starts exactly where the 1920px wide left monitor ends
-    scale = 1,
-})
+require("monitors")
 
 
 
@@ -45,8 +31,8 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal    = "kitty"
-local fileManager = "nautilus"
-local menu = "hyprlauncher"
+local fileManager = "dolphin"
+local menu = "rofi -show window"
 
 
 -------------------
@@ -173,6 +159,12 @@ hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1.25, bezier = "
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 
 -- Ref https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
+hl.workspace_rule({ workspace = "name:second", monitor = "HDMI-A-1", default = true })
+
+for i = 1, 5 do
+    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-2", persistent = true })
+end
+
 -- "Smart gaps" / "No gaps when only"
 -- uncomment all if you wish to use that.
 -- hl.workspace_rule({ workspace = "w[tv1]", gaps_out = 0, gaps_in = 0 })

@@ -1,0 +1,58 @@
+{
+  "group/power": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 500,
+      "children-class": "not-power",
+      "transition-left-to-right": false
+    },
+    "modules": [
+      "custom/power", // Always the first item (toggle button)
+      "custom/shutdown",
+      "custom/reboot",
+      "custom/suspend",
+      "custom/lock",
+      "custom/logout"
+    ]
+  },
+
+  "custom/power": {
+    "format": "󰐥",
+    "tooltip": false
+  },
+
+  "custom/shutdown": {
+    "format": "󰐥",
+    "tooltip": true,
+    "tooltip-format": "Shutdown",
+    "on-click": "sudo shutdown --now"
+  },
+
+  "custom/reboot": {
+    "format": "",
+    "tooltip": true,
+    "tooltip-format": "Reboot",
+    "on-click": "sudo restart --now"
+  },
+
+  "custom/suspend": {
+    "format": "󰤄",
+    "tooltip": true,
+    "tooltip-format": "Suspend",
+    "on-click": "systemctl suspend"
+  },
+
+  "custom/lock": {
+    "format": "󰌾",
+    "tooltip": true,
+    "tooltip-format": "Lock",
+    "on-click": "hyprlock"
+  },
+
+  "custom/logout": {
+    "format": "󰍃",
+    "tooltip": true,
+    "tooltip-format": "Log Out",
+    "on-click": "hyprshutdown"
+  }
+}

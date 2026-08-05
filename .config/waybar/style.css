@@ -2,8 +2,8 @@
 @import "tokens/state.css";
 @import "tokens/workspace.css";
 @import "tokens/widget.css";
-@import "tokens/batt-clock.css";
 @import "tokens/slider.css";
+@import "tokens/power.css";
 
 * {
   margin: 0;
@@ -14,73 +14,10 @@
   font-family: "Manrope";
 }
 
+#clock {
+  color: @secondary_fixed_dim;
+}
+
 window#waybar {
-  background: transparent;
-}
-
-/* Main power toggle icon */
-#custom-power {
-    background-color: #f38ba8;
-    color: #11111b;
-    border-radius: 8px;
-    padding: 2px 10px;
-    margin: 4px;
-    font-size: 14px;
-}
-
-/* Light Mode Theme */
-
-/* Main Power Toggle Button */
-#custom-power {
-    background-color: #e9eff5;
-    color: #e64553;
-    border-radius: 99px;
-    padding: 2px 12px;
-    margin: 4px 2px;
-    font-size: 18px;
-}
-
-#custom-power:hover {
-    background-color: #e64553;
-    color: #e9eff5;
-}
-
-/* Expanded Drawer Buttons */
-#custom-shutdown,
-#custom-reboot,
-#custom-suspend,
-#custom-lock,
-#custom-logout {
-    background-color: #e6e9ef;
-    color: #4c4f69;
-    border-radius: 4px;
-    padding: 2px 10px;
-    margin: 4px 2px;
-    font-size: 18px;
-}
-
-/* Hover States for Drawer Items */
-#custom-shutdown:hover {
-    background-color: #d20f39;
-    color: #eff1f5;
-}
-
-#custom-reboot:hover {
-    background-color: #fe640b;
-    color: #eff1f5;
-}
-
-#custom-suspend:hover {
-    background-color: #1e66f5;
-    color: #eff1f5;
-}
-
-#custom-lock:hover {
-    background-color: #df8e1d;
-    color: #eff1f5;
-}
-
-#custom-logout:hover {
-    background-color: #40a02b;
-    color: #eff1f5;
+  background: @surface_container;
 }
